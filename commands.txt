@@ -1,0 +1,2 @@
+Linux is interesting
+I am  learning bash
